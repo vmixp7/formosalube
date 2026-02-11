@@ -1,0 +1,228 @@
+@charset "utf-8";
+/* button */
+.btn_gray,.btn_green,.btn_save,.btn_cancel,.btn_del,.btn_apply{
+	font-size:13px;
+	font-family:Arial;
+	font-weight:bold;	
+	-moz-border-radius:2px;
+	-webkit-border-radius:2px;
+	border-radius:2px;	
+	padding:5px 0;
+	text-align:center;
+	text-decoration:none;
+	-webkit-box-shadow:0px 0px 1px #CCC;
+ 	-moz-box-shadow:0px 0px 1px #CCC;
+ 	box-shadow:0px 0px 1px #CCC;	
+	display:inline-block;
+	cursor: pointer;	
+}
+.btn_leftmenu {
+	width:152px;
+	font-size:11px;
+	font-family:Arial;
+	font-weight:normal;
+	-moz-border-radius:2px;
+	-webkit-border-radius:2px;
+	border-radius:2px;	
+	padding:12px 0px 12px 20px;	
+	text-decoration:none;	
+	color:#666;
+	font-weight:bold;
+	display:inline-block;	
+ 	-webkit-box-shadow:0px 0px 5px #CCC;
+ 	-moz-box-shadow:0px 0px 5px #CCC;
+ 	box-shadow:0px 0px 5px #CCC;
+}
+.left_g{
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(5%, #f2f2f2), color-stop(100%, #e8e8e8) );
+	background:-moz-linear-gradient( center top, #f2f2f2 5%, #e8e8e8 100% );
+	background:-ms-linear-gradient( top, #f2f2f2 5%, #e8e8e8 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#f2f2f2', endColorstr='#e8e8e8');
+	background-color:#e8e8e8;
+	border:1px solid #AAA;
+}
+.left_b{
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(5%, #f1f6f7), color-stop(100%, #e8f0f2) );
+	background:-moz-linear-gradient( center top, #f1f6f7 5%, #e8f0f2 100% );
+	background:-ms-linear-gradient( top, #f1f6f7 5%, #e8f0f2 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#f1f6f7', endColorstr='#e8f0f2');
+	background-color:#e8f0f2;
+	border:1px solid #9bc1d5;
+}
+.left_g:hover {
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(5%, #dfdfdf), color-stop(100%, #ededed) );
+	background:-moz-linear-gradient( center top, #dfdfdf 5%, #ededed 100% );
+	background:-ms-linear-gradient( top, #dfdfdf 5%, #ededed 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#dfdfdf', endColorstr='#ededed');
+	background-color:#dfdfdf;
+}
+.left_b:hover {
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(5%, #e8f0f2), color-stop(100%, #f1f6f7) );
+	background:-moz-linear-gradient( center top, #e8f0f2 5%, #f1f6f7 100% );
+	background:-ms-linear-gradient( top, #e8f0f2 5%, #f1f6f7 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#e8f0f2', endColorstr='#f1f6f7');
+	background-color:#e8f0f2;
+}
+.btn_leftmenu:active {
+	position:relative;
+	top:1px;
+}
+.btn_gray {		
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(5%, #FAFAFA), color-stop(100%, #EEEEEE) );
+	background:-moz-linear-gradient( center top, #FAFAFA 5%, #EEEEEE 100% );
+	background:-ms-linear-gradient( top, #FAFAFA 5%, #EEEEEE 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#FAFAFA', endColorstr='#EEEEEE');	
+	background-color:#EEEEEE;
+	border:1px solid #CCC;
+	color:#666;
+	padding:5px 10px;	
+}
+.btn_gray:hover {
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(5%, #EEEEEE), color-stop(100%, #FAFAFA) );
+	background:-moz-linear-gradient( center top, #EEEEEE 5%, #FAFAFA 100% );
+	background:-ms-linear-gradient( top, #EEEEEE 5%, #FAFAFA 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#EEEEEE', endColorstr='#FAFAFA');
+	background-color:#EEEEEE;
+	color:#666;
+}
+.btn_gray:active {
+	position:relative;
+	top:1px;
+}
+.btn_green {		
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(5%, #5dbc46), color-stop(100%, #358a28) );
+	background:-moz-linear-gradient( center top, #5dbc46 5%, #358a28 100% );
+	background:-ms-linear-gradient( top, #5dbc46 5%, #358a28 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#5dbc46', endColorstr='#358a28');
+	background-color:#5dbc46;
+	color:#FFF;	
+	border:1px solid #084;
+	padding:5px 10px;
+}.btn_green:hover {
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(5%, #358a28), color-stop(100%, #5dbc46) );
+	background:-moz-linear-gradient( center top, #358a28 5%, #5dbc46 100% );
+	background:-ms-linear-gradient( top, #358a28 5%, #5dbc46 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#358a28', endColorstr='#5dbc46');
+	background-color:#358a28;
+	color:#FFF;
+}.btn_green:active {
+	position:relative;
+	top:1px;
+}
+/*----save---*/
+.btn_save {
+	border-radius:50px; 
+	width:80px;	
+	background-color:#ff5200;
+	border:1px solid #ff5200;
+	color:#FFF;	
+}.btn_save:hover {
+	border:1px solid #eb3201;
+	background-color:#eb2701;
+	color:#FFF;
+}.btn_save:active {
+	position:relative;
+	top:1px;
+}
+.btn_save:disabled{
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(5%, #addda2), color-stop(100%, #9bc694) );
+	background:-moz-linear-gradient( center top, #addda2 5%, #9bc694 100% );
+	background:-ms-linear-gradient( top, #addda2 5%, #9bc694 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#addda2', endColorstr='#9bc694');
+	border:1px solid #9bc694;	
+}
+.btn_save:hover:disabled{
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(5%, #addda2), color-stop(100%, #9bc694) );
+	background:-moz-linear-gradient( center top, #addda2 5%, #9bc694 100% );
+	background:-ms-linear-gradient( top, #addda2 5%, #9bc694 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#addda2', endColorstr='#9bc694');
+	border:1px solid #9bc694;		
+}
+/*------apply,del------*/
+.btn_del,.btn_apply {
+	width:130px;	
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(5%, #f00), color-stop(100%, #933) );
+	background:-moz-linear-gradient( center top, ##f00 5%, #933 100% );
+	background:-ms-linear-gradient( top, #f00 5%, #933 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#f00', endColorstr='#933');
+	background-color:#5dbc46;
+	color:#FFF;
+	border:1px solid #003815;	
+}
+.btn_del:hover,.btn_apply:hover{
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(5%, #933), color-stop(100%, #f00) );
+	background:-moz-linear-gradient( center top, #933 5%, #f00 100% );
+	background:-ms-linear-gradient( top, #933 5%, #f00 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#933', endColorstr='#f00');
+	background-color:#933;
+	color:#FFF;
+}
+.btn_del:active ,.btn_apply:active{
+	position:relative;
+	top:1px;
+}
+/*cancel*/
+.btn_cancel {
+	width:130px;			
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(5%, #FAFAFA), color-stop(100%, #EEEEEE) );
+	background:-moz-linear-gradient( center top, #FAFAFA 5%, #EEEEEE 100% );
+	background:-ms-linear-gradient( top, #FAFAFA 5%, #EEEEEE 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#FAFAFA', endColorstr='#EEEEEE');	
+	background-color:#EEEEEE;
+	border:1px solid #CCC;
+	color:#666;	
+}
+.btn_cancel:hover {
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(5%, #EEEEEE), color-stop(100%, #FAFAFA) );
+	background:-moz-linear-gradient( center top, #EEEEEE 5%, #FAFAFA 100% );
+	background:-ms-linear-gradient( top, #EEEEEE 5%, #FAFAFA 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#EEEEEE', endColorstr='#FAFAFA');
+	background-color:#EEEEEE;
+	color:#666;
+}
+.btn_cancel:active {
+	position:relative;
+	top:1px;
+}
+/*select*/
+/*
+select,.select{	
+	border-radius:2px;
+	-webkit-box-shadow:0px 0px 2px #CCC;
+	-moz-box-shadow:0px 0px 2px #CCC;
+	box-shadow:0px 0px 2px #CCC;  
+	background-color:#009;  	
+	height:25px;
+	line-height: 1;
+	border: 1px solid #CCC;    
+	-webkit-appearance: none;
+	background: url(../img/icon_select.png) no-repeat right #ddd;
+}
+*/
+.top_btn {
+	font-size:11px;		
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(5%, #5dbc46), color-stop(100%, #358a28) );
+	background:-moz-linear-gradient( center top, #5dbc46 5%, #358a28 100% );
+	background:-ms-linear-gradient( top, #5dbc46 5%, #358a28 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#5dbc46', endColorstr='#358a28');
+	-moz-border-radius:2px;
+	-webkit-border-radius:2px;
+	border-radius:2px;	
+	background-color:#5dbc46;
+	color:#FFF;	
+	border:1px solid #084;
+	padding:5px;
+}.top_btn:hover {
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(5%, #358a28), color-stop(100%, #5dbc46) );
+	background:-moz-linear-gradient( center top, #358a28 5%, #5dbc46 100% );
+	background:-ms-linear-gradient( top, #358a28 5%, #5dbc46 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#358a28', endColorstr='#5dbc46');
+	background-color:#358a28;
+	color:#FFF;
+}.top_btn:active {
+	position:relative;
+	top:1px;
+}
+select:disabled{
+	color:#aaa;
+}

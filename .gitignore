@@ -1,0 +1,7 @@
+www-root/images/
+www-root/*.log
+www-root/*.tmp
+www-root/.env
+.DS_Store
+Thumbs.db
+

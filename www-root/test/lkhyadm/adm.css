@@ -1,0 +1,115 @@
+@charset "utf-8";
+/* CSS Document */
+#left {
+	background-color: #333;
+	width: 200px;
+}
+#header {
+	background-color: #9FBAD0;
+}
+#header h1 {
+	color: #FFF;
+	margin: 0px;
+	padding: 20px;		
+}
+body {
+	margin: 0px;
+}
+#menu {
+	background-color: #BFC287;
+}
+/*- Menu Tabs 3--------------------------- */
+ #tabs3 {
+      float:left;
+      width:100%;
+      background:#E4E6EB;
+      font-size:93%;
+      line-height:normal;
+      }
+    #tabs3 ul {
+          margin:0;
+          padding:10px 10px 0 50px;
+          list-style:none;
+      }
+    #tabs3 li {
+      display:inline;
+      margin:0;
+      padding:0;
+      }
+    #tabs3 a {
+      float:left;
+      background:url("tableft3.gif") no-repeat left top;
+      margin:0;
+      padding:0 0 0 4px;
+      text-decoration:none;
+      }
+    #tabs3 a span {
+      float:left;
+      display:block;
+      background:url("tabright3.gif") no-repeat right top;
+      padding:5px 15px 4px 6px;
+      color:#FFF;
+      }
+    /* Commented Backslash Hack hides rule from IE5-Mac \*/
+    #tabs3 a span {float:none;}
+    /* End IE5-Mac hack */
+    #tabs3 a:hover span {
+      color:#FFF;
+      }
+    #tabs3 a:hover {
+      background-position:0% -42px;
+      }
+    #tabs3 a:hover span {
+      background-position:100% -42px;
+      }
+
+      #tabs3 #current a {
+              background-position:0% -42px;
+      }
+      #tabs3 #current a span {
+              background-position:100% -42px;
+}
+#userform{
+	padding: 100px;
+}
+#userform th{
+	color: #FFF;
+	border: 1px solid #CCC;
+	background-color: #069;
+}
+#userform td{
+	border: 1px solid #CCC;	
+}
+#logout{
+	color:#fff;
+	position:absolute;
+	right:20px;
+}
+.inline{
+	display:inline;
+}
+#top{
+	padding:30px 10px 10px 10px;
+}
+.del_all{
+	margin-top:50px;
+	text-align:right;
+}
+.edit{
+	width:20px;
+	height:20px;
+	display:block;
+	background:url('images/edit.png') no-repeat;	
+}
+.delete{
+	width:20px;
+	height:20px;
+	display:block;
+	background:url('images/delete.png') no-repeat;	
+}
+.photo{
+	width:20px;
+	height:20px;
+	display:block;
+	background:url('images/photo.png') no-repeat;	
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!-- saved from url=(0038)http://www.buycar.tw/bootstrap/1.html# -->
+<html><object type="{0C55C096-0F1D-4F28-AAA2-85EF591126E7}" cotype="cs" id="cosymantecbfw" style="width: 0px; height: 0px; display: block;"></object><head><meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+<title>Bootstrap 101 Template</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Bootstrap -->
+<link href="css/bootstrap.min.css" rel="stylesheet" media="screen">
+
+<script src="http://code.jquery.com/jquery.js"></script>
+<script src="js/bootstrap.min.js"></script> 
+<script>
+	$(function(){
+		$('#pop1,#pop2').popover();
+		$('#pop1').click(function(){
+			// $('#pop2').popover('hide');
+			var o = $('#pop2').data('popover');
+			o.hide();
+		});
+		$('#pop2').click(function(){
+			// $('#pop1').popover('hide');
+			var o = $('#pop1').data('popover');
+			o.hide();
+		});
+		$('h1').click(function(){
+			var o = $('#pop1').data('popover');
+			o.$tip.css('left','500px')
+		});
+	})
+</script>
+  </head>
+  <body style="">
+  <div id="ddd"></div>
+    <h1>Hello, world!</h1>
+
+   <a href="#" id="pop1" class="btn" data-toggle="popover" data-placement="bottom" data-content="Vivamus sagittis lacus vel augue laoreet rutrum faucibus." title="" data-original-title="Popover on bottom1">Popover on bottom1</a>
+   <a href="#" id="pop2" class="btn" data-toggle="popover" data-placement="bottom" data-content="Vivamus sagittis lacus vel augue laoreet rutrum faucibus." title="" data-original-title="Popover on bottom2">Popover on bottom2</a>
+
+</body></html>
